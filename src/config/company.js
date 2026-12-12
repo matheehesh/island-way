@@ -3,24 +3,21 @@
  *  CENTRAL COMPANY CONFIGURATION
  *  Edit this one file to change the brand name, contact details,
  *  opening hours and social links across the whole website.
- *  Every value marked PLACEHOLDER must be replaced before launch.
+ *  Keep contact details here so all website links and displays stay in sync.
  * ─────────────────────────────────────────────────────────────
  */
 const company = {
   // PLACEHOLDER: temporary brand name. Used by the logo, footer, page titles and messages.
-  name: 'Ceylon Journey',
+  name: 'ISLAND WAY',
   nameSuffix: 'Private Transport',
   tagline: 'Your Journey. Our Priority.',
   shortDescription:
     'Private, comfortable and reliable tourist transportation across Sri Lanka, from airport arrival to your final farewell.',
 
-  // PLACEHOLDER: international format, digits only (no +, spaces or dashes).
-  // Example for a Sri Lankan mobile: 94771234567
-  whatsappNumber: '94XXXXXXXXX',
-  // PLACEHOLDER: shown on screen. Replace with your real number.
-  phoneDisplay: '+94 XX XXX XXXX',
-  // PLACEHOLDER
-  email: 'hello@yourcompany.example',
+  // International format, digits only (no +, spaces or dashes).
+  whatsappNumber: '94740577922',
+  phoneDisplay: '+94740577922',
+  email: 'matheehesh2002@gmail.com',
 
   // PLACEHOLDER
   address: 'Your business address, City, Sri Lanka',

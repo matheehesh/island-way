@@ -80,8 +80,8 @@ export default function BookingForm() {
             onSubmit={(e) => { e.preventDefault(); submit('whatsapp') }} aria-label="Quote request form">
             <div className="grid gap-5 sm:grid-cols-2">
               <Field id="name" label="Full name" error={errors.name}><input {...props('name')} type="text" autoComplete="name" placeholder="Your full name" /></Field>
-              <Field id="email" label="Email address" error={errors.email}><input {...props('email')} type="email" autoComplete="email" placeholder="you@example.com" /></Field>
-              <Field id="whatsapp" label="WhatsApp number" error={errors.whatsapp}><input {...props('whatsapp')} type="tel" autoComplete="tel" placeholder="+44 7700 900123" /></Field>
+              <Field id="email" label="Email address" error={errors.email}><input {...props('email')} type="email" autoComplete="email" placeholder="Your email address" /></Field>
+              <Field id="whatsapp" label="WhatsApp number" error={errors.whatsapp}><input {...props('whatsapp')} type="tel" autoComplete="tel" placeholder="Your WhatsApp number" /></Field>
               <Field id="date" label="Travel date" error={errors.date}><input {...props('date')} type="date" min={today} /></Field>
               <Field id="pickup" label="Pickup location" error={errors.pickup}><input {...props('pickup')} type="text" placeholder="e.g. Bandaranaike Airport (CMB)" /></Field>
               <Field id="dropoff" label="Drop-off location" error={errors.dropoff}><input {...props('dropoff')} type="text" placeholder="e.g. Ella, hotel name" /></Field>

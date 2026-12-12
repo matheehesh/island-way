@@ -21,7 +21,7 @@ export default function AboutSection({ showLink = true }) {
         <Reveal className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[32px] shadow-lift">
             <LandscapeArt hue={150} className="absolute inset-0" />
-            <Img sources={['/images/hero/about.jpg']} alt="A scenic journey through Sri Lanka" className="absolute inset-0 h-full w-full object-cover" />
+            <Img sources={['/images/about/about.jpg']} alt="A scenic journey through Sri Lanka" className="absolute inset-0 h-full w-full object-cover" />
           </div>
           <div className="absolute -bottom-6 -right-2 max-w-[230px] rounded-2xl bg-forest p-5 text-cream shadow-lift sm:-right-8">
             <p className="font-display text-xl leading-snug">From the airport to the last farewell, one team looks after your journey.</p>

@@ -25,9 +25,9 @@ export function validateBooking(v) {
   const e = {}
   if (!v.name.trim()) e.name = 'Please enter your full name.'
   if (!v.email.trim()) e.email = 'Please enter your email address.'
-  else if (!EMAIL_RE.test(v.email.trim())) e.email = 'Enter a valid email, for example name@example.com.'
+  else if (!EMAIL_RE.test(v.email.trim())) e.email = 'Enter a valid email address.'
   if (!v.whatsapp.trim()) e.whatsapp = 'Please enter your WhatsApp number with country code.'
-  else if (!PHONE_RE.test(v.whatsapp.trim())) e.whatsapp = 'Use digits with country code, for example +44 7700 900123.'
+  else if (!PHONE_RE.test(v.whatsapp.trim())) e.whatsapp = 'Enter a valid phone number with country code.'
   if (!v.pickup.trim()) e.pickup = 'Tell us where we should pick you up.'
   if (!v.dropoff.trim()) e.dropoff = 'Tell us where you are going.'
   if (!v.date) e.date = 'Choose your travel date.'

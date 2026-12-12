@@ -29,7 +29,7 @@ export default function DestinationsSection({ showHeading = true, showLink = tru
   const close = useCallback(() => { setActive(null); if (hash) navigate({ hash: '' }, { replace: true }) }, [hash, navigate])
 
   return (
-    <section id="destinations" aria-labelledby="dest-title" className="section bg-forest-900 text-white">
+    <section id="destinations" aria-labelledby="dest-title" className="section destinations-section bg-forest-900 text-white">
       <div className="container-x">
         {showHeading && (
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
