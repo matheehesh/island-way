@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream font-sans text-charcoal antialiased; overflow-x: hidden; }
+  h1, h2, h3, h4 { @apply font-display font-medium; letter-spacing: -0.015em; }
+  :focus-visible { outline: 2px solid #C9A45C; outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: #C9A45C; color: #0A231C; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+  .section { @apply py-20 sm:py-24 lg:py-28; }
+
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-semibold transition duration-300 disabled:opacity-60 disabled:cursor-not-allowed; }
+  .btn-gold { @apply btn bg-gold text-forest-900 shadow-[0_10px_30px_-10px_rgba(201,164,92,.8)] hover:bg-gold-300 hover:-translate-y-0.5; }
+  .btn-forest { @apply btn bg-forest text-cream hover:bg-forest-600 hover:-translate-y-0.5; }
+  .btn-ghost-light { @apply btn border border-white/40 text-white hover:bg-white hover:text-forest; }
+  .btn-outline { @apply btn border border-forest/25 text-forest hover:border-forest hover:bg-forest hover:text-cream; }
+  .btn-whatsapp { @apply btn bg-[#1FA855] text-white hover:bg-[#178a45] hover:-translate-y-0.5; }
+
+  .field-label { @apply mb-1.5 block text-sm font-semibold text-charcoal; }
+  .field { @apply w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-[15px] text-charcoal placeholder:text-charcoal/40 transition focus:border-forest focus:outline-none focus:ring-4 focus:ring-gold/30; }
+  .field-error { @apply border-red-500 focus:border-red-500 focus:ring-red-200; }
+}
