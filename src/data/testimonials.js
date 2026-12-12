@@ -1,6 +1,6 @@
-/** DEMONSTRATION CONTENT ONLY. Replace with real, permissioned reviews before launch. */
-export const testimonials = [
-  { name: 'Sample guest A', origin: 'Placeholder country', text: 'Sample review text showing how a guest story about a smooth airport pickup will appear here.' },
-  { name: 'Sample guest B', origin: 'Placeholder country', text: 'Sample review text showing how feedback about a friendly, professional driver will appear here.' },
-  { name: 'Sample guest C', origin: 'Placeholder country', text: 'Sample review text showing how a family’s comment about a comfortable multi-day journey will appear here.' },
+/** General travel-experience highlights, not customer testimonials. */
+export const travelExperiences = [
+  { name: 'Airport Pickups', text: 'Begin your Sri Lanka visit with a comfortable airport transfer and a smooth start to your journey.' },
+  { name: 'Family Holidays', text: 'Travel as a family in comfort, with helpful support as you explore the island together.' },
+  { name: 'Exploring Sri Lanka', text: 'Discover Sri Lanka’s beautiful destinations with comfortable transport and support along the way.' },
 ]

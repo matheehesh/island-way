@@ -17,7 +17,7 @@ export default function VehiclesSection({ showHeading = true, showLink = true })
         )}
         <p className={`${showHeading ? 'mt-8' : ''} flex items-start gap-2 rounded-xl bg-gold/15 p-4 text-sm text-charcoal/80`}>
           <Info size={18} className="mt-0.5 shrink-0 text-gold-600" />
-          These are example vehicle categories. Capacities are indicative, and availability and prices are provided on request.
+          Explore our range of comfortable vehicles for every journey. Passenger capacities are approximate, and availability and prices are provided on request.
         </p>
         <div className="mt-10 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
           {vehicles.map((v, i) => <Reveal key={v.id} delay={(i % 3) * 0.08} className="flex"><div className="flex w-full"><VehicleCard vehicle={v} /></div></Reveal>)}

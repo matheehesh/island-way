@@ -19,10 +19,9 @@ const company = {
   phoneDisplay: '+94740577922',
   email: 'matheehesh2002@gmail.com',
 
-  // PLACEHOLDER
-  address: 'Your business address, City, Sri Lanka',
+  address: 'Sri Lanka',
   hours: [
-    { days: 'Monday to Sunday', time: 'PLACEHOLDER: e.g. 6:00 AM to 10:00 PM' },
+    { days: 'Monday to Sunday', time: '6:00 AM to 10:00 PM' },
   ],
   responseNote: 'We usually reply as soon as we can during opening hours.',
 

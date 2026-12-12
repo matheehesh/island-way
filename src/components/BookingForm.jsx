@@ -103,10 +103,6 @@ export default function BookingForm() {
               <button type="submit" className="btn-gold flex-1 text-base sm:flex-none sm:px-10">Request a Quote</button>
               <button type="button" onClick={() => submit('email')} className="btn-outline flex-1 sm:flex-none"><Mail size={18} />Send by email instead</button>
             </div>
-            <p className="mt-5 flex items-start gap-2 text-sm text-charcoal/65">
-              <Info size={16} className="mt-0.5 shrink-0 text-gold-600" />
-              Submitting opens WhatsApp with your details pre-filled. No booking is confirmed until {company.name} reviews your request and replies to you.
-            </p>
             {!isEmailConfigured && <p className="mt-2 text-xs text-red-600">Setup note for the site owner: replace the placeholder email in src/config/company.js.</p>}
           </motion.form>
         )}
