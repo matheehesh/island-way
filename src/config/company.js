@@ -17,7 +17,7 @@ const company = {
   // International format, digits only (no +, spaces or dashes).
   whatsappNumber: '94740577922',
   phoneDisplay: '+94740577922',
-  email: 'matheehesh2002@gmail.com',
+  email: 'islandwaylanka@gmail.com',
 
   address: 'Sri Lanka',
   hours: [
